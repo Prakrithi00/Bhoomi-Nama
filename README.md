@@ -14,7 +14,7 @@ license: mit
 
 # Welcome to Streamlit!
 For accessing the app , please click the link below:
-https://huggingface.co/spaces/prakrithiReddy/Bhoomi-Nama
+huggingface.co/spaces/prakrithiReddy/Bhoomi-Nama
 
 Edit `streamlit_app.py` to customize this app to your heart's desire. :heart:
 
